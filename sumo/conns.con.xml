@@ -1,0 +1,7 @@
+<connections>
+  <connection from="main1" to="merge" fromLane="0" toLane="1"/>
+  <connection from="main1" to="merge" fromLane="1" toLane="2"/>
+  <connection from="ramp" to="merge" fromLane="0" toLane="0"/>
+  <connection from="merge" to="main2" fromLane="1" toLane="0"/>
+  <connection from="merge" to="main2" fromLane="2" toLane="1"/>
+</connections>
