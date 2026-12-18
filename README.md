@@ -1,7 +1,7 @@
 # Correlated perception faults in automated vehicle fleets
 
 Simulation code, run outputs and analysis scripts for the manuscript
-*Same model, same mistake: Correlated perception faults in automated vehicle fleets turn single crashes into pileups*
+*Correlated perception failures and pileup risk in automated vehicle fleets: A microscopic traffic simulation study*
 (submitted to *Communications in Transportation Research*).
 
 When many automated vehicles (AVs) share one driving model, a scene that confuses one of them can confuse every
