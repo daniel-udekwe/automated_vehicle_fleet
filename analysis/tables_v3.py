@@ -55,7 +55,7 @@ Design & Injections & \makecell{Faults per\\ injection} & \makecell{Crashes per\
 """ + "\n".join(rows) + r"""
 \bottomrule
 \end{tabular*}
-\par\smallskip\raggedright\footnotesize Note: Model combination (i) (EIDM humans, IDM AVs, LC2013) unless stated. Events $\geq$ 5: share of injections that produced an event of five or more crashes. The SL2015 run comprises one seed, because the sublane model ran about ten times slower; no clustered standard error is given for it.
+\par\smallskip\raggedright\footnotesize Note: Model combination (i) (EIDM humans, IDM AVs, LC2013) unless stated. Events $\geq$ 5: share of injections that produced an event of five or more crashes. The SL2015 run comprises one seed, because the sublane model ran about ten times slower; no clustered standard error is given for it. The 12 km run comprises two seeds (48 injections), so its standard error is approximate.
 \end{table*}
 """
     (OUT / "tab_sumo.tex").write_text(tex)
