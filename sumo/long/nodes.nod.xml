@@ -1,0 +1,11 @@
+<nodes>
+  <node id="a0" x="0" y="0" type="priority"/>
+  <node id="m1a" x="2000" y="0" type="priority"/> <node id="m1b" x="2300" y="0" type="priority"/>
+  <node id="d1a" x="3700" y="0" type="priority"/> <node id="d1b" x="4000" y="0" type="priority"/>
+  <node id="m2a" x="6000" y="0" type="priority"/> <node id="m2b" x="6300" y="0" type="priority"/>
+  <node id="d2a" x="7700" y="0" type="priority"/> <node id="d2b" x="8000" y="0" type="priority"/>
+  <node id="m3a" x="10000" y="0" type="priority"/> <node id="m3b" x="10300" y="0" type="priority"/>
+  <node id="z" x="12000" y="0" type="priority"/>
+  <node id="r1" x="1750" y="-70" type="priority"/> <node id="r2" x="5750" y="-70" type="priority"/> <node id="r3" x="9750" y="-70" type="priority"/>
+  <node id="o1" x="4250" y="-70" type="priority"/> <node id="o2" x="8250" y="-70" type="priority"/>
+</nodes>

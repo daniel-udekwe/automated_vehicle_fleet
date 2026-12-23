@@ -1,0 +1,12 @@
+report,entity,month,time,city,crash_with,sv_move
+30270-13817,Waymo LLC,JAN-2026,03:53,Tempe,Passenger Car,Stopped
+30270-14075,Waymo LLC,FEB-2026,02:12,San Francisco,Passenger Car,Parked
+30270-14355,Waymo LLC,MAR-2026,12:48,San Francisco,Passenger Car,Proceeding Straight
+30270-11224,Waymo LLC,JUN-2025,17:34,Mesa,SUV,Proceeding Straight
+30270-11424,Waymo LLC,JUL-2025,13:27,Phoenix,SUV,Proceeding Straight
+30270-11715,Waymo LLC,SEP-2025,11:08,Phoenix,Heavy Truck,Stopped
+30270-15346,Waymo LLC,JUN-2026,20:14,San Francisco,SUV,Backing
+31101-15100,Avride Inc.,MAY-2026,12:43,Dallas,Passenger Car,Merging
+30270-14890,Waymo LLC,MAY-2026,21:51,Phoenix,SUV,Passing
+30270-16174,Waymo LLC,AUG-2026,13:52,Atlanta,Passenger Car,Passing
+30270-16207,Waymo LLC,AUG-2026,13:52,Atlanta,SUV,Stopped

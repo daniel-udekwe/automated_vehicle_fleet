@@ -1,0 +1,18 @@
+<edges>
+  <edge id="A" from="a0" to="m1a" numLanes="2" speed="30" priority="3"/>
+  <edge id="M1" from="m1a" to="m1b" numLanes="3" speed="30" priority="3"/>
+  <edge id="B" from="m1b" to="d1a" numLanes="2" speed="30" priority="3"/>
+  <edge id="D1" from="d1a" to="d1b" numLanes="3" speed="30" priority="3"/>
+  <edge id="C" from="d1b" to="m2a" numLanes="2" speed="30" priority="3"/>
+  <edge id="M2" from="m2a" to="m2b" numLanes="3" speed="30" priority="3"/>
+  <edge id="Dd" from="m2b" to="d2a" numLanes="2" speed="30" priority="3"/>
+  <edge id="D2" from="d2a" to="d2b" numLanes="3" speed="30" priority="3"/>
+  <edge id="E" from="d2b" to="m3a" numLanes="2" speed="30" priority="3"/>
+  <edge id="M3" from="m3a" to="m3b" numLanes="3" speed="30" priority="3"/>
+  <edge id="F" from="m3b" to="z" numLanes="2" speed="30" priority="3"/>
+  <edge id="R1" from="r1" to="m1a" numLanes="1" speed="30" priority="1"/>
+  <edge id="R2" from="r2" to="m2a" numLanes="1" speed="30" priority="1"/>
+  <edge id="R3" from="r3" to="m3a" numLanes="1" speed="30" priority="1"/>
+  <edge id="O1" from="d1b" to="o1" numLanes="1" speed="30" priority="1"/>
+  <edge id="O2" from="d2b" to="o2" numLanes="1" speed="30" priority="1"/>
+</edges>

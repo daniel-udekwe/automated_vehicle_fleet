@@ -1,6 +1,6 @@
+*.pyc
+__pycache__/
 bin/
 data/reproduced/
-__pycache__/
-*.pyc
-sumo/tmp/
 sumo/clog/
+sumo/tmp/

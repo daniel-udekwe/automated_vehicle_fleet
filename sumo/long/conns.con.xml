@@ -1,0 +1,17 @@
+<connections>
+  <connection from="A" to="M1" fromLane="0" toLane="1"/> <connection from="A" to="M1" fromLane="1" toLane="2"/>
+  <connection from="R1" to="M1" fromLane="0" toLane="0"/>
+  <connection from="M1" to="B" fromLane="1" toLane="0"/> <connection from="M1" to="B" fromLane="2" toLane="1"/>
+  <connection from="B" to="D1" fromLane="0" toLane="0"/> <connection from="B" to="D1" fromLane="0" toLane="1"/> <connection from="B" to="D1" fromLane="1" toLane="2"/>
+  <connection from="D1" to="O1" fromLane="0" toLane="0"/>
+  <connection from="D1" to="C" fromLane="1" toLane="0"/> <connection from="D1" to="C" fromLane="2" toLane="1"/>
+  <connection from="C" to="M2" fromLane="0" toLane="1"/> <connection from="C" to="M2" fromLane="1" toLane="2"/>
+  <connection from="R2" to="M2" fromLane="0" toLane="0"/>
+  <connection from="M2" to="Dd" fromLane="1" toLane="0"/> <connection from="M2" to="Dd" fromLane="2" toLane="1"/>
+  <connection from="Dd" to="D2" fromLane="0" toLane="0"/> <connection from="Dd" to="D2" fromLane="0" toLane="1"/> <connection from="Dd" to="D2" fromLane="1" toLane="2"/>
+  <connection from="D2" to="O2" fromLane="0" toLane="0"/>
+  <connection from="D2" to="E" fromLane="1" toLane="0"/> <connection from="D2" to="E" fromLane="2" toLane="1"/>
+  <connection from="E" to="M3" fromLane="0" toLane="1"/> <connection from="E" to="M3" fromLane="1" toLane="2"/>
+  <connection from="R3" to="M3" fromLane="0" toLane="0"/>
+  <connection from="M3" to="F" fromLane="1" toLane="0"/> <connection from="M3" to="F" fromLane="2" toLane="1"/>
+</connections>

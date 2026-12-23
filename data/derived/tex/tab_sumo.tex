@@ -1,0 +1,21 @@
+\begin{table*}[width=\textwidth,cols=7,pos=t]
+\caption{Paired injections in SUMO (3,900 veh/h and 80\% AVs unless stated), mean (SE)}\label{tab:sumo}
+\begin{tabular*}{\tblwidth}{@{\extracolsep{\fill}}lrrcccr@{}}
+\toprule
+Design & Injections & \makecell{Faults per\\ injection} & \makecell{Crashes per\\ 1,000 faults} & \makecell{Pileup crashes\\ per 1,000 faults} & \makecell{Events $\geq$ 5\\ (\%)} & \makecell{Largest\\ event} \\
+\midrule
+Hotspot, mixed types & 192 & 49.4 & 50.8 (3.8) & 48.0 (3.9) & 17.2 & 25 \\
+Hotspot, missed detection & 192 & 64.3 & 97.4 (10.8) & 94.2 (10.7) & 41.7 & 24 \\
+Hotspot, phantom brake & 192 & 42.5 & -0.6 (0.5) & 0.0 (0.0) & 0.0 & 1 \\
+Independent, mixed types & 288 & 1.0 & 45.8 (12.7) & 0.0 (0.0) & 0.0 & 1 \\
+Independent, missed detection & 288 & 1.0 & 35.1 (7.0) & 0.0 (0.0) & 0.0 & 1 \\
+Hotspot, three models & 96 & 18.4 & 27.7 (4.7) & 14.2 (4.9) & 2.1 & 6 \\
+Hotspot, 50\% AVs & 96 & 32.6 & 68.6 (8.4) & 65.4 (7.6) & 20.8 & 21 \\
+Hotspot, 2,500 veh/h & 96 & 33.7 & 0.0 (0.0) & 0.0 (0.0) & 0.0 & 0 \\
+Hotspot, $T_P$ = 10 min, $Q$ = 0.1 & 96 & 34.8 & 30.2 (4.6) & 6.6 (2.0) & 0.0 & 4 \\
+Hotspot, Krauss humans and ACC AVs & 96 & 55.3 & 26.4 (6.0) & 24.9 (6.1) & 10.4 & 23 \\
+Hotspot, sublane model SL2015 & 24 & 46.3 & 61.2 (--) & 59.4 (--) & 25.0 & 15 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\raggedright\footnotesize Note: Model combination (i) (EIDM humans, IDM AVs, LC2013) unless stated. Events $\geq$ 5: share of injections that produced an event of five or more crashes. The SL2015 run comprises one seed, because the sublane model ran about ten times slower; no clustered standard error is given for it.
+\end{table*}

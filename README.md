@@ -98,6 +98,42 @@ driving models; `lam_a` AV fault rate (per AV-hour for hotspots, per AV-km with 
 `Q` failure probability at a hotspot; `lam_h` human lapse rate (per vehicle-hour). The header of `src/road2.c`
 documents all arguments, the output columns and the optional logs.
 
+## Version 3: paired injections, sensitivity analysis and SUMO validation
+
+The revision adds a second simulator version and a second estimator.
+
+| Path | What it holds |
+| --- | --- |
+| `src/road3.c` | Same traffic model as `road2.c`, with separate random-number streams (arrivals, vehicle types, and two streams per vehicle), a wreckage collision rule (`crash=2`), every constant as a `key=value` argument, and a branching mode that saves the full state at snapshots and runs one fault-free and several injected branches from each. |
+| `experiments/run_branch.py` | Runs `road3` designs in branching mode (resumable). Designs are JSON files in `experiments/designs/`. |
+| `experiments/queue_v3.sh` | Runs every version-3 experiment in order. |
+| `sumo/inject_sumo.py`, `sumo/run_inject.py` | The same paired-injection design in SUMO (libsumo, state saved and reloaded per branch); `sumo/long/` holds the 12 km network with five ramps. |
+| `data/v3/` | Outputs: one line per injection with the injected run (`i_` columns) and its paired base run (`b_` columns). `data/v3/example/` holds the trajectories of the example pair in the paper. |
+| `analysis/pairs.py` | Yields per fault with standard errors clustered by base trajectory. |
+| `analysis/sensitivity.py` | Sensitivity indices for the Latin hypercubes (`md` and `pb`). |
+| `analysis/make_figures_v3.py`, `analysis/tables_v3.py` | Figures and tables of the new sections. |
+| `analysis/sgo.py`, `data/sgo/` | Analysis of NHTSA Standing General Order crash reports for automated driving systems (public NHTSA files `SGO-2021-01_Incident_Reports_{ADS,ADAS,OTHER}.csv`, saved as `ads.csv`, `adas.csv`, `other.csv`); results in `data/derived/sgo_*.csv`. |
+
+Reproduce:
+```
+make                                   # also builds bin/road3
+experiments/queue_v3.sh                # all version-3 experiments, several hours on two cores
+python3 analysis/sensitivity.py md; python3 analysis/sensitivity.py pb
+python3 analysis/make_figures_v3.py; python3 analysis/tables_v3.py
+python3 analysis/sgo.py                # crash-report analysis (about 15 min for the permutation tests)
+```
+`road3` with `inj=3` reproduces the continuous experiments of `road2` statistically (not row for row, because the random streams differ). Two branches of one snapshot are identical until the injected fault; with `Q=0` an injection run equals its base run exactly.
+
+Version-3 experiments (`experiments/designs/`):
+
+| Design file | Content |
+| --- | --- |
+| `e1_base.json` | Hotspots and single independent faults; mixed and missed-detection faults; human lapse rate 2 or 0.01 per veh-h; removal or wreckage |
+| `e3_lifetime_q.json` | Hotspot lifetime (2 min, 10 min, 1 h) by failure probability per pass (0.02 to 0.8); six cells with wreckage |
+| `e4_diversity.json` | 1, 2, 3, 5 and 10 driving models, 80 and 100% AVs |
+| `e5_lhs_md.json`, `e6_lhs_pb.json` | Latin hypercubes (1,000 and 400 points) over the ranges in `lhs_ranges.json` |
+| `sumo_inject.json` | SUMO designs: model combinations, fault types, independent faults, three models, 50% AVs, 2,500 veh/h, long-lived low-Q hotspot, 12 km network |
+
 ## Notes
 
 The simulation code, analysis scripts and manuscript text were developed with the assistance of Claude (Anthropic);
